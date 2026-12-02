@@ -36,7 +36,7 @@
     "@platformos/platformos-check-common": "1.2.1",
     "@platformos/platformos-check-docs-updater": "1.2.1",
     "@platformos/platformos-common": "0.2.1",
-    "glob": "^14.0.4",
+    "glob": "^14.0.6",
     "vscode-uri": "^3.2.0",
     "yaml": "^2.9.1"
   },

@@ -33,7 +33,7 @@
     "jsonc-parser": "^3.3.1",
     "line-column": "^1.0.2",
     "lodash": "^4.18.1",
-    "minimatch": "^11.0.7",
+    "minimatch": "^11.0.10",
     "vscode-uri": "^3.2.0",
     "yaml": "^2.9.1"
   },

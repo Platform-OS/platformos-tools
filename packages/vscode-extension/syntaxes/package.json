@@ -7,7 +7,7 @@
     "build": "node build/index.js",
     "dev": "node build/watch.js",
     "test": "mocha --full-trace tests/test.js",
-    "test:accept": "copyfiles -u 2 \"tests/generated/*\" tests/baselines",
+    "test:accept": "node -e \"const fs = require('fs'); for (const f of fs.readdirSync('tests/generated')) fs.copyFileSync('tests/generated/' + f, 'tests/baselines/' + f)\"",
     "test:diff": "git diff --no-index -- tests/baselines/ tests/generated/"
   },
   "repository": {
@@ -25,7 +25,6 @@
   "homepage": "https://github.com/Shopify/liquid-tm-grammar#readme",
   "devDependencies": {
     "chai": "^4.3.6",
-    "copyfiles": "^2.3.0",
     "cross-env": "^5.1.1",
     "js-yaml": "^4.1.0",
     "mocha": "^12.0.3",

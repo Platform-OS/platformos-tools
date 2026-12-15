@@ -85,7 +85,7 @@
     "eslint": "^10.14.0",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.14.0",
-    "minimatch": "^11.0.7",
+    "minimatch": "^11.0.10",
     "ovsx": "^1.4.0",
     "rimraf": "^6.1.4",
     "ts-node": "^10.9.2",

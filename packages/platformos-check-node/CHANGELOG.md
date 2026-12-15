@@ -1,5 +1,14 @@
 # @platformos/theme-check-node
 
+## 1.2.2
+
+### Patch Changes
+
+- cfc1e18: Dependency and security updates
+- Updated dependencies [cfc1e18]
+  - @platformos/platformos-check-common@1.2.2
+  - @platformos/platformos-check-docs-updater@1.2.2
+
 ## 1.2.1
 
 ### Patch Changes

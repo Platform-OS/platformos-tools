@@ -1,5 +1,15 @@
 # @platformos/platformos-mcp-supervisor
 
+## 0.2.3
+
+### Patch Changes
+
+- Updated dependencies [cfc1e18]
+  - @platformos/platformos-check-common@1.2.2
+  - @platformos/platformos-check-node@1.2.2
+  - @platformos/platformos-graph@0.2.3
+  - @platformos/platformos-language-server-common@0.1.4
+
 ## 0.2.2
 
 ### Patch Changes

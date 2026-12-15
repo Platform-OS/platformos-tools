@@ -1,5 +1,11 @@
 # @platformos/theme-check-common
 
+## 1.2.2
+
+### Patch Changes
+
+- cfc1e18: Dependency and security updates
+
 ## 1.2.1
 
 ### Patch Changes

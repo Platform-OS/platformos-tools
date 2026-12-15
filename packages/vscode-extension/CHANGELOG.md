@@ -1,5 +1,16 @@
 ## platformos-check-vscode
 
+## 0.4.4
+
+### Patch Changes
+
+- cfc1e18: Dependency and security updates
+- Updated dependencies [cfc1e18]
+  - @platformos/platformos-check-common@1.2.2
+  - @platformos/platformos-language-server-node@0.1.4
+  - @platformos/platformos-language-server-common@0.1.4
+  - @platformos/platformos-language-server-browser@0.1.4
+
 ## 0.4.3
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # @platformos/theme-language-server-common
 
+## 0.1.4
+
+### Patch Changes
+
+- Updated dependencies [cfc1e18]
+  - @platformos/platformos-check-common@1.2.2
+  - @platformos/platformos-graph@0.2.3
+
 ## 0.1.3
 
 ### Patch Changes

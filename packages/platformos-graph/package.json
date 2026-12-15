@@ -1,6 +1,6 @@
 {
   "name": "@platformos/platformos-graph",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "platformOS App Graph as a data structure",
   "author": "platformOS",
   "homepage": "https://github.com/Platform-OS/platformos-tools/tree/master/packages/platformos-graph#readme",
@@ -28,14 +28,14 @@
   },
   "dependencies": {
     "@platformos/liquid-html-parser": "^0.2.1",
-    "@platformos/platformos-check-common": "1.2.1",
+    "@platformos/platformos-check-common": "1.2.2",
     "@platformos/platformos-common": "0.2.1",
     "acorn": "^8.19.0",
     "js-yaml": "^4.1.1",
     "vscode-uri": "^3.2.0"
   },
   "devDependencies": {
-    "@platformos/platformos-check-node": "1.2.1",
+    "@platformos/platformos-check-node": "1.2.2",
     "@types/js-yaml": "^4.0.9",
     "typescript": "^5.9.0"
   }

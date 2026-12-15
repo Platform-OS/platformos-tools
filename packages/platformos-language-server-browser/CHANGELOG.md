@@ -1,5 +1,11 @@
 # @platformos/theme-language-server-browser
 
+## 0.1.4
+
+### Patch Changes
+
+- @platformos/platformos-language-server-common@0.1.4
+
 ## 0.1.3
 
 ### Patch Changes

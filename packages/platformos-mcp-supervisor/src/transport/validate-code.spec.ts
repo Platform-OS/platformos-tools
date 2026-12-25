@@ -783,6 +783,7 @@ describe('validate_code: bounded work', () => {
   it('caps a stalled impact at ITS deadline, far below the lint deadline', async () => {
     expect(IMPACT_DEADLINE_MS).toBeLessThan(MIN_LINT_DEADLINE_MS);
 
+    const realSetTimeout = globalThis.setTimeout;
     vi.useFakeTimers();
     try {
       const pending = runValidateCode(
@@ -800,11 +801,14 @@ describe('validate_code: bounded work', () => {
       // ADVANCE UNTIL IT SETTLES, rather than once. Impact now runs AFTER the primary lint, so
       // its deadline timer does not exist yet at this point — a single advance fires nothing and
       // the call then waits for ever. The loop also covers the project read, which is real
-      // filesystem I/O and completes on its own schedule rather than on a timer.
+      // filesystem I/O and completes on its own schedule rather than on a timer — so each pass
+      // also yields a few REAL milliseconds. Without that, on a loaded machine all passes can run
+      // before the read lands, the impact timer is never armed, and the call waits for ever.
       let settled;
       const done = pending.then((value) => (settled = value));
-      for (let i = 0; i < 20 && settled === undefined; i += 1) {
+      for (let i = 0; i < 400 && settled === undefined; i += 1) {
         await vi.advanceTimersByTimeAsync(IMPACT_DEADLINE_MS + 1);
+        await new Promise((resolve) => realSetTimeout(resolve, 5));
       }
       const result = single(await done);
 
